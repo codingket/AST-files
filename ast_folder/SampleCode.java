@@ -1,15 +1,14 @@
+
 public class SampleCode {
-    public void execute(int threshold) {
-        int count = 0;
-        for (int i = 0; i < threshold; i++) {
-            if (i == 3) {
-                continue;
+    public void execute(int n) {
+        int sum = 0;
+
+        for (int i = 0; i < n; i++) {
+            if (i % 2 == 0) {
+                sum += i;
             }
-            if (i == 8) {
-                break;
-            }
-            count += i;
         }
-        System.out.println(count);
+
+        System.out.println(sum);
     }
 }
